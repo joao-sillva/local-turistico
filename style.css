@@ -1,3 +1,19 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Open Sans", sans-serif;
+  background: #F5F4F0;
+}
+
+#page {
+  width: 800px;
+  margin: 88px auto;
+}
+
 .highlights img {
   width: 100%;
   border-radius: 28px;
